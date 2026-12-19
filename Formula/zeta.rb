@@ -1,9 +1,9 @@
 class Zeta < Formula
   desc "Header-only general purpose library"
   homepage "https://github.com/redcode/Zeta"
-  url "https://zeta.st/download/Zeta-0.1-pre-2026-12-09.tar.xz"
-  version "0.1-pre-2026-12-09"
-  sha256 "21d565dfdd54d61f84760769d8dd58ec60f363675c0f889284765953aab7db5e"
+  url "https://zeta.st/download/Zeta-0.1-pre-2026-12-19.tar.xz"
+  version "0.1-pre-2026-12-19"
+  sha256 "d671541774177a84448d70d57d3670ee48829d3c93ee63cf3d99540454dcb0a9"
   license "LGPL-3.0-or-later"
 
   depends_on "cmake" => :build
